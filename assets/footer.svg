@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 72" width="960" height="72" preserveAspectRatio="none" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#06b6d4" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#waveGrad2)" d="M0,32 C160,64 320,0 480,32 C640,64 800,0 960,32 L960,72 L0,72 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,32 C160,64 320,0 480,32 C640,64 800,0 960,32 L960,72 L0,72 Z;
+              M0,24 C160,0 320,64 480,28 C640,0 800,64 960,24 L960,72 L0,72 Z;
+              M0,32 C160,64 320,0 480,32 C640,64 800,0 960,32 L960,72 L0,72 Z"/>
+  </path>
+  <path fill="url(#waveGrad)" d="M0,44 C200,14 360,68 540,38 C720,8 840,56 960,40 L960,72 L0,72 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,44 C200,14 360,68 540,38 C720,8 840,56 960,40 L960,72 L0,72 Z;
+              M0,36 C200,64 360,12 540,46 C720,64 840,18 960,48 L960,72 L0,72 Z;
+              M0,44 C200,14 360,68 540,38 C720,8 840,56 960,40 L960,72 L0,72 Z"/>
+  </path>
+</svg>
